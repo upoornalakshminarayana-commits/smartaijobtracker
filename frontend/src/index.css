@@ -1,0 +1,147 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@300;400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-inter: 'Inter', sans-serif;
+  --font-outfit: 'Outfit', sans-serif;
+
+  /* Force override all slate variables in Tailwind */
+  --color-slate-100: var(--th-s100);
+  --color-slate-200: var(--th-s200);
+  --color-slate-300: var(--th-s300);
+  --color-slate-400: var(--th-s400);
+  --color-slate-500: var(--th-s500);
+  --color-slate-600: var(--th-s600);
+  --color-slate-700: var(--th-s700);
+  --color-slate-800: var(--th-s800);
+  --color-slate-900: var(--th-s900);
+  --color-slate-950: var(--th-s950);
+
+  /* Force override indigo accents */
+  --color-indigo-400: var(--th-i400);
+  --color-indigo-500: var(--th-i500);
+  --color-indigo-600: var(--th-i600);
+}
+
+@layer base {
+
+  /* DARK (Default) */
+  :root {
+    --th-s100: #f1f5f9;
+    --th-s200: #e2e8f0;
+    --th-s300: #cbd5e1;
+    --th-s400: #94a3b8;
+    --th-s500: #64748b;
+    --th-s600: #475569;
+    --th-s700: #334155;
+    --th-s800: #1e293b;
+    --th-s900: #0f172a;
+    --th-s950: #0b0f1a;
+
+    --th-i400: #818cf8;
+    --th-i500: #6366f1;
+    --th-i600: #4f46e5;
+  }
+
+  /* LIGHT */
+  :root[data-theme="light"] {
+    --th-s100: #0f172a;
+    /* Dark text */
+    --th-s200: #1e293b;
+    /* Med-dark text */
+    --th-s300: #334155;
+    /* Secondary text */
+    --th-s400: #475569;
+    /* Muted */
+    --th-s500: #64748b;
+    /* Border-dark */
+    --th-s600: #cbd5e1;
+    /* Border */
+    --th-s700: #e2e8f0;
+    /* Sub-border */
+    --th-s800: #f1f5f9;
+    /* Card / Hover */
+    --th-s900: #ffffff;
+    /* Surface */
+    --th-s950: #f8fafc;
+    /* App Background */
+
+    --th-i400: #60a5fa;
+    --th-i500: #3b82f6;
+    --th-i600: #2563eb;
+  }
+
+  /* BLUE / TECH */
+  :root[data-theme="blue"] {
+    --th-s100: #e2e8f0;
+    --th-s200: #cbd5e1;
+    --th-s300: #a8b2d1;
+    --th-s400: #8892b0;
+    --th-s500: #64ffda;
+    /* Bright accents / muted text */
+    --th-s600: #30476d;
+    --th-s700: #30476d;
+    --th-s800: #233554;
+    /* Card */
+    --th-s900: #112240;
+    /* Surface */
+    --th-s950: #0a192f;
+    /* Background */
+
+    --th-i400: #64ffda;
+    --th-i500: #0ea5e9;
+    --th-i600: #0284c7;
+  }
+}
+
+body {
+  font-family: var(--font-inter);
+  background-color: var(--th-s950);
+  color: var(--th-s200);
+  -webkit-font-smoothing: antialiased;
+}
+
+body * {
+  transition-property: background-color, border-color, color;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 400ms;
+}
+
+h1,
+h2,
+h3,
+h4,
+.font-heading {
+  font-family: var(--font-outfit);
+}
+
+::-webkit-scrollbar {
+  width: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--th-s800);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--th-s700);
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+.fade-in {
+  animation: fadeIn 0.3s ease-in-out;
+}

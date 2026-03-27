@@ -1,0 +1,66 @@
+# ─── Sensitive / Secret Files ───────────────────────────────────────────────
+.env
+.env.*
+!.env.example          # Keep the .env.example template
+firebase-credentials.json
+*.pem
+*.key
+*.p12
+secrets/
+
+# ─── Databases ───────────────────────────────────────────────────────────────
+*.db
+*.sqlite
+*.sqlite3
+jobtracker.db
+
+# ─── Python ──────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+venv/
+venv*/
+env/
+.venv/
+.venv*/
+*.venv
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ─── Node / Frontend ─────────────────────────────────────────────────────────
+node_modules/
+frontend/dist/
+frontend/dist-ssr/
+*.tsbuildinfo
+
+# ─── Logs ────────────────────────────────────────────────────────────────────
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+server.log
+
+# ─── Temp / Test Artifacts ───────────────────────────────────────────────────
+check.txt
+test_ai.txt
+models.txt
+
+# ─── OS / Editor ─────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
